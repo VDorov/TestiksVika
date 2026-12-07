@@ -4,15 +4,15 @@ import androidx.compose.ui.window.Window
 import androidx.compose.ui.window.application
 
 fun V(){
-    println("Когда-нибудь")
+    println("One day")
 }
 
 fun D(){
-    println("мы это сделаем")
+    println("we did that")
 }
 
 fun main(){
-    fun V()
-    fun D()
-    println("Виктория Доровских")
+     V()
+     D()
+    println("Text")
 }
