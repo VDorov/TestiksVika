@@ -14,4 +14,5 @@ fun D(){
 fun main(){
     fun V()
     fun D()
+    println("Виктория Доровских")
 }
