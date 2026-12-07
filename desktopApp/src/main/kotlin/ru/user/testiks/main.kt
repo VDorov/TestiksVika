@@ -16,7 +16,6 @@ fun B(){
     println(guess)
 }
 fun main(){
-
      V()
      D()
 
